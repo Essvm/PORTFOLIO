@@ -460,7 +460,7 @@ button {
 
 .hero-image-wrap {
   width: 100%;
-  height: clamp(340px, 44vh, 480px);
+  aspect-ratio: 6 / 5;
   position: relative;
   background-color: #ECE7DE;
   overflow: hidden;
