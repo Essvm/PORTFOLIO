@@ -1,5 +1,123 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+    "url": "nuttery.html",
+    "color": "mint",
+    "category": "branding",
+    "title": "NUTTERY — THE LAST ONE",
+    "navTitle": "NUTTERY — THE LAST ONE",
+    "label": "BRAND IDENTITY / PACKAGING / CAMPAIGN",
+    "description": "The Last One turns the moment when one cashew is left in the bowl into a campaign for NUTTERY, an accessible premium nuts brand.",
+    "cover": "assets/nuttery/01.webp",
+    "images": [
+      {
+        "src": "assets/nuttery/01.webp",
+        "caption": "NUTTERY — Cashews Done Right",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/nuttery/02.webp",
+        "caption": "NUTTERY — The Last One campaign layouts",
+        "width": 819,
+        "height": 1024
+      },
+      {
+        "src": "assets/nuttery/03.webp",
+        "caption": "NUTTERY — The race for the last cashew",
+        "width": 1050,
+        "height": 1312
+      },
+      {
+        "src": "assets/nuttery/04.webp",
+        "caption": "NUTTERY — The Last One campaign poster",
+        "width": 542,
+        "height": 678
+      },
+      {
+        "src": "assets/nuttery/05.webp",
+        "caption": "NUTTERY — Packaging and visual identity system",
+        "width": 819,
+        "height": 1024
+      },
+      {
+        "src": "assets/nuttery/06.webp",
+        "caption": "NUTTERY — Crunch Better outdoor poster",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "details": {
+      "summary": "The Last One turns the moment when one cashew is left in the bowl into a campaign for NUTTERY, an accessible premium nuts brand.",
+      "brief": "Translate a familiar snack-table moment into a campaign that feels playful and easy to recognize.",
+      "direction": "Forest-green packaging, golden cashews and tabletop scenes built around the race for the last bite.",
+      "role": "Creative direction, brand identity and campaign design.",
+      "workflow": "Self-initiated concept with AI-assisted campaign imagery."
+    },
+    "includeWithManagedProjects": true
+  },
+  {
+    "url": "break.html",
+    "color": "pink",
+    "category": "branding",
+    "title": "BREAK — A BREAK WORTH TAKING",
+    "navTitle": "BREAK — A BREAK WORTH TAKING",
+    "label": "BAKERY IDENTITY / PACKAGING / CAMPAIGN",
+    "description": "BREAK is a fictional Cairo bakery identity built around the first break of a pastry. The split in the wordmark carries through to packaging and product photography.",
+    "cover": "assets/break/01.webp",
+    "images": [
+      {
+        "src": "assets/break/01.webp",
+        "caption": "BREAK — Chocolate cookie, split open",
+        "width": 1122,
+        "height": 1122
+      },
+      {
+        "src": "assets/break/02.webp",
+        "caption": "BREAK — A Break Worth Taking campaign concept",
+        "width": 676,
+        "height": 676
+      },
+      {
+        "src": "assets/break/03.webp",
+        "caption": "BREAK — Butter croissant poster",
+        "width": 1122,
+        "height": 1122
+      },
+      {
+        "src": "assets/break/04.webp",
+        "caption": "BREAK — Pistachio Danish poster",
+        "width": 1122,
+        "height": 1122
+      },
+      {
+        "src": "assets/break/05.webp",
+        "caption": "BREAK — Bakery counter and pastry display",
+        "width": 1122,
+        "height": 1122
+      },
+      {
+        "src": "assets/break/06.webp",
+        "caption": "BREAK — Pastry box and takeaway packaging",
+        "width": 1122,
+        "height": 1122
+      },
+      {
+        "src": "assets/break/07.webp",
+        "caption": "BREAK — BREAK closing wordmark",
+        "width": 453,
+        "height": 453
+      }
+    ],
+    "details": {
+      "summary": "BREAK is a fictional Cairo bakery identity built around the first break of a pastry. The split in the wordmark carries through to packaging and product photography.",
+      "brief": "Create a recognizable identity for a contemporary Cairo bakery serving cookies, croissants and pastries.",
+      "direction": "Oxblood and cream, a split wordmark and close-up pastry textures carry the same idea across the campaign.",
+      "role": "Creative direction, brand identity and campaign design.",
+      "workflow": "Self-initiated concept with AI-assisted campaign imagery."
+    },
+    "includeWithManagedProjects": true
+  },
+  {
     "url": "eish-open-circle.html",
     "color": "yellow",
     "category": "branding",

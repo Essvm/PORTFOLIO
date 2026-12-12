@@ -34,7 +34,11 @@
         if (typeof project.id !== 'string' || ids.has(project.id) || typeof project.title !== 'string' || !/^(?:[a-z0-9-]+\.html|project\.html\?id=[a-z0-9][a-z0-9-]{1,79})$/.test(project.url) || !allowedImage(project.cover) || !Array.isArray(project.images) || !project.images.length || project.images.length > 500 || !project.images.every(im => allowedImage(im.src) && Number.isInteger(im.width) && Number.isInteger(im.height) && im.width > 0 && im.height > 0)) throw Error('Invalid project');
         ids.add(project.id);
       }
-      root.PORTFOLIO_PROJECTS = body.projects;
+      const managedUrls = new Set(body.projects.map(project => project.url));
+      const bundledProjects = (root.PORTFOLIO_PROJECTS || []).filter(
+        project => project.includeWithManagedProjects && !managedUrls.has(project.url)
+      );
+      root.PORTFOLIO_PROJECTS = [...bundledProjects, ...body.projects];
       root.PORTFOLIO_SETTINGS = body.settings || {};
       root.PORTFOLIO_CONTENT_AVAILABLE = true;
     } catch { root.PORTFOLIO_CONTENT_AVAILABLE = false; }
@@ -62,7 +66,7 @@
     const metadata = { 'og:title': project.share?.title || project.title + ' | Essam Adel', 'og:image': new URL(project.share?.image || project.cover, location.href).href, 'og:description': project.share?.description || project.description, 'og:url': new URL(project.url, location.href).href };
     for (const [property, value] of Object.entries(metadata)) { let el = document.querySelector('meta[property="' + property + '"]'); if (!el) { el = document.createElement('meta'); el.setAttribute('property', property); document.head.append(el); } el.setAttribute('content', value); }
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', new URL(project.url, location.href).href);
-    const info=document.querySelector('.project-detail-title')?.parentElement;if(info&&!document.getElementById('copyProjectShare')){const button=document.createElement('button');button.id='copyProjectShare';button.type='button';button.className='copy-project-share';button.textContent='Copy project link';button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('https://essam-portfolio-metrics.rubyplume16385.chatgpt.site/share/'+project.id);button.textContent='Link copied';setTimeout(()=>button.textContent='Copy project link',2500);}catch{button.textContent='Please allow clipboard access';}});info.append(button);}
+    const info=document.querySelector('.project-detail-title')?.parentElement;if(info&&!document.getElementById('copyProjectShare')){const button=document.createElement('button');button.id='copyProjectShare';button.type='button';button.className='copy-project-share';button.textContent='Copy project link';button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(project.id ? 'https://essam-portfolio-metrics.rubyplume16385.chatgpt.site/share/' + project.id : new URL(project.url, location.href).href);button.textContent='Link copied';setTimeout(()=>button.textContent='Copy project link',2500);}catch{button.textContent='Please allow clipboard access';}});info.append(button);}
     document.querySelector('[data-project-loading]')?.remove();
     document.querySelectorAll('[data-dynamic-project-content]').forEach(el => { el.hidden = false; });
   }
