@@ -19,8 +19,9 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=studio-20261119-3">
+  <link rel="stylesheet" href="byessam-theme.css?v=1">
 </head>
-<body>
+<body data-scene="break">
 
   <!-- Top Announcement Ticker -->
   <aside class="top-ticker" aria-label="Announcement">
@@ -49,8 +50,8 @@
       <!-- Desktop & Mobile Nav Menu -->
       <nav class="nav-menu-wrapper" aria-label="Main navigation">
         <ul class="nav-links">
-          <li><a href="#work" class="nav-link">Work</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
           <li><a href="#services" class="nav-link">Services</a></li>
           <li><a href="#contact" class="nav-cta">Let's Talk ↗</a></li>
         </ul>
@@ -66,73 +67,33 @@
   </header>
 
   <main>
-    <!-- =======================================================================
-         SECTION 1: HERO / COVER (Inspired by Reference Panel 1)
-         ======================================================================= -->
-    <section class="hero-section" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        
-        <!-- Left Giant Yellow Poster Card -->
-        <article class="hero-yellow-card">
-          <div class="hero-meta-top">
-            <span class="hero-meta-tag">CREATIVE PORTFOLIO / 2026</span>
-            <span class="pill-tag pink">SELECTED WORKS</span>
-          </div>
-
-          <h1 class="hero-main-title" id="hero-heading">
-            PORT<br>FOLIO<span class="dot">.</span>
-          </h1>
-
-          <p class="hero-tagline">
-            Bold ideas. Clear visuals. Creative work that makes brands stand out.
-          </p>
-
-          <div class="hero-tag-pills">
-            <span class="pill-tag orange">Advertising</span>
-            <span class="pill-tag pink">Branding</span>
-            <span class="pill-tag mint">Social Media</span>
-            <span class="pill-tag lavender">AI Visuals</span>
-          </div>
-
-          <!-- Overlapping Pink Starburst Sticker -->
-          <div class="starburst-sticker hero-sticker-hire" aria-hidden="true">
-            <svg viewBox="0 0 100 100">
-              <polygon points="98,50 83,64 84,84 64,83 50,98 36,83 16,84 17,64 2,50 17,36 16,16 36,17 50,2 64,17 84,16 83,36" fill="#FF8ED9" stroke="#161616" stroke-width="3" stroke-linejoin="round"/>
-            </svg>
-            <span>HIRE<br>ME!</span>
-          </div>
-        </article>
-
-        <!-- Right Hero Visual Stack -->
-        <div class="hero-visual-stack">
-          <div class="hero-image-frame">
-            <div class="hero-image-wrap">
-              <img src="make-it-loud-hero.webp"
-                   alt="Make It Loud. Yellow and cream lettering with a black pebble mascot on lavender."
-                   width="1230" height="1025"
-                   fetchpriority="high">
-            </div>
-            <div class="hero-image-caption-bar">
-              <span>CAMPAIGNS × CONCEPTS × ART DIRECTION</span>
-              <span class="pill-tag yellow">FEATURED</span>
-            </div>
-          </div>
-
-          <!-- Subcards Row -->
-          <div class="hero-subcards-row">
-            <div class="hero-subcard lavender">
-              <span class="subcard-label">THE DESIGNER</span>
-              <span class="subcard-val">ESSAM ADEL</span>
-            </div>
-            <a href="#about" class="hero-subcard mint" aria-label="Learn more about Essam Adel">
-              <span class="subcard-label">GRAPHIC DESIGNER</span>
-              <span class="subcard-val">ABOUT ME ↗</span>
-            </a>
-          </div>
-        </div>
-
-      </div>
-    </section>
+    <section class="hero ink-hero shell" aria-labelledby="hero-heading">
+ <div class="intro ink-intro">
+  <p class="role">Essam Adel · Independent graphic designer</p>
+  <h1 id="hero-heading">Good design.<br>Bad at<br><em>whispering.</em></h1>
+  <p class="hero-tagline">Brand identities, packaging and campaigns.</p>
+  <div class="hero-actions"><a class="cta" href="#work">See selected work</a><a class="hero-contact" href="#contact">Start a project</a></div>
+ </div>
+ <div class="ink-stage" id="ink-stage">
+  <div class="ink-type" id="ink-type" aria-hidden="true">BREAK</div>
+  <div class="ink-dots" aria-hidden="true"></div>
+  <div class="ink-orbit" aria-hidden="true"></div>
+  <span class="ink-cross" aria-hidden="true">+</span>
+  <figure class="ink-print" id="ink-print">
+   <img id="ink-art" src="assets/break/01.webp" width="1122" height="1122" alt="BREAK poster with a chocolate cookie split open" fetchpriority="high">
+   <figcaption><strong id="ink-title">BREAK</strong><span id="ink-kind">IDENTITY &amp; CAMPAIGN</span></figcaption>
+  </figure>
+  <a class="ink-open" id="ink-open" href="break.html">Open project</a>
+ </div>
+ <div class="ink-select" aria-label="Switch the artwork and page colors">
+  <p>Switch the artwork</p>
+  <div class="ink-options">
+   <button class="ink-option" type="button" data-scene="break" aria-pressed="true" aria-controls="ink-stage"><img src="assets/break/01.webp" alt=""> <span>BREAK</span></button>
+   <button class="ink-option" type="button" data-scene="eish" aria-pressed="false" aria-controls="ink-stage"><img src="assets/eish/01_open_circle_cover.webp" alt=""> <span>EISH</span></button>
+   <button class="ink-option" type="button" data-scene="street-kicks" aria-pressed="false" aria-controls="ink-stage"><img src="street-kicks-box-hero.webp" alt=""> <span>NEXT Street Kicks</span></button>
+  </div>
+ </div>
+</section>
 
     <!-- =======================================================================
          SECTION 2: ABOUT ME (Inspired by Reference Panel 2)
@@ -473,8 +434,9 @@
 
   <!-- Scripts -->
   <script src="projects.js?v=managed-20261212"></script>
-  <script src="portfolio.js?v=managed-20261212"></script>
+  <script src="portfolio.js?v=break-theme-1"></script>
   <script src="inquiries.js?v=studio-20261119-3"></script>
+  <script src="featured-work.js?v=break-theme-1"></script>
   <script src="script.js?v=studio-20261119-3"></script>
 </body>
 </html>

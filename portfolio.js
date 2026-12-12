@@ -86,7 +86,13 @@
     const services=document.querySelector('.services-grid');if(services&&Array.isArray(s.services))services.innerHTML=s.services.map((item,i)=>'<div class="service-card '+escape(item.color)+'"><div><div class="service-icon-box">'+pad(i+1)+'</div><h3 class="service-title">'+escape(item.title)+'</h3><p class="service-desc">'+escape(item.description)+'</p></div><span class="pill-tag white" style="margin-top:16px;align-self:flex-start">'+escape(item.tag)+'</span></div>').join('');
     const links=document.querySelector('.contact-rows-list');if(links&&Array.isArray(s.contactLinks))links.innerHTML=s.contactLinks.filter(link=>/^(https:\/\/|mailto:|tel:)/.test(link.url)).map(link=>'<a href="'+escape(link.url)+'" class="contact-row-card '+escape(link.color)+'" data-contact-channel="'+escape(['instagram','behance','email','phone','whatsapp'].includes(link.id)?link.id:'other')+'"'+(link.url.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':'')+'><span class="contact-row-label">'+escape(link.label)+'</span><span class="contact-row-value"><span>'+escape(link.display)+'</span></span></a>').join('');
     if(document.querySelector('.project-bars-list')){if(s.seoTitle)document.title=s.seoTitle;for(const [selector,value]of [['meta[name="description"]',s.seoDescription],['meta[property="og:title"]',s.seoTitle],['meta[property="og:description"]',s.seoDescription]])if(value)document.querySelector(selector)?.setAttribute('content',value);}
-    const p=projects.find(p=>p.id===s.featuredProjectId),frame=document.querySelector('.hero-image-wrap');if(p&&frame){const im=p.images.find(im=>im.src===p.cover)||{src:p.cover};frame.innerHTML='<a href="'+escape(p.url)+'" aria-label="'+escape(p.title)+'"><img src="'+escape(imageSource(im))+'" alt="'+escape(p.title)+'" fetchpriority="high" decoding="async"></a>';text('.hero-image-caption-bar > span:first-child',p.title);}
+    const featured = projects.find(project => project.id === s.featuredProjectId);
+    if (featured && document.querySelector('.ink-options')) {
+      const image = imageSource(featured.images.find(item => item.src === featured.cover) || {src: featured.cover});
+      document.dispatchEvent(new CustomEvent('portfolio:featured-project', {detail: {
+        image, url: featured.url, title: featured.title, navTitle: featured.navTitle, label: featured.label
+      }}));
+    }
   }
   function init() {
     const projects = root.PORTFOLIO_PROJECTS;
