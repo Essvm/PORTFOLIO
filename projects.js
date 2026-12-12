@@ -1,6 +1,7 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
     "url": "nuttery.html",
+    "managedProjectId": "project-0a510838-dceb-4316-96ec-38b826eae170",
     "color": "mint",
     "category": "branding",
     "title": "NUTTERY — THE LAST ONE",
@@ -57,6 +58,7 @@ globalThis.PORTFOLIO_PROJECTS = [
   },
   {
     "url": "break.html",
+    "managedProjectId": "project-54c1f042-248f-4ca5-93e8-6f142532911c",
     "color": "pink",
     "category": "branding",
     "title": "BREAK — A BREAK WORTH TAKING",

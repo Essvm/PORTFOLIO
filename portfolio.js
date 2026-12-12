@@ -34,11 +34,18 @@
         if (typeof project.id !== 'string' || ids.has(project.id) || typeof project.title !== 'string' || !/^(?:[a-z0-9-]+\.html|project\.html\?id=[a-z0-9][a-z0-9-]{1,79})$/.test(project.url) || !allowedImage(project.cover) || !Array.isArray(project.images) || !project.images.length || project.images.length > 500 || !project.images.every(im => allowedImage(im.src) && Number.isInteger(im.width) && Number.isInteger(im.height) && im.width > 0 && im.height > 0)) throw Error('Invalid project');
         ids.add(project.id);
       }
-      const managedUrls = new Set(body.projects.map(project => project.url));
-      const bundledProjects = (root.PORTFOLIO_PROJECTS || []).filter(
-        project => project.includeWithManagedProjects && !managedUrls.has(project.url)
-      );
-      root.PORTFOLIO_PROJECTS = [...bundledProjects, ...body.projects];
+      const bundledProjects = (root.PORTFOLIO_PROJECTS || []).filter(project => project.includeWithManagedProjects);
+      const legacyUrls = new Map(bundledProjects.filter(project => project.managedProjectId)
+        .map(project => [project.managedProjectId, project.url]));
+      const managedProjects = body.projects.map(project => {
+        const legacyUrl = legacyUrls.get(project.id);
+        return legacyUrl ? { ...project, url: legacyUrl } : project;
+      });
+      const managedUrls = new Set(managedProjects.map(project => project.url));
+      root.PORTFOLIO_PROJECTS = [
+        ...bundledProjects.filter(project => !managedUrls.has(project.url)),
+        ...managedProjects
+      ];
       root.PORTFOLIO_SETTINGS = body.settings || {};
       root.PORTFOLIO_CONTENT_AVAILABLE = true;
     } catch { root.PORTFOLIO_CONTENT_AVAILABLE = false; }
