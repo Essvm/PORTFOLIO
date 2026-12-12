@@ -19,6 +19,20 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=studio-20261119-3">
+  <style>
+    .recent-projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(20px, 3.5vw, 36px);
+      margin-bottom: clamp(24px, 4vw, 48px);
+    }
+
+    @media (max-width: 700px) {
+      .recent-projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -264,6 +278,25 @@
           </div>
         </div>
 
+        <section class="recent-projects" aria-label="Recent projects">
+          <article class="project-card" data-category="branding">
+            <div class="project-card-header"><span class="card-cat-pill">BRAND IDENTITY / CAMPAIGN</span></div>
+            <div class="project-card-thumb"><img src="assets/nuttery/01.webp" alt="NUTTERY — The Last One" loading="lazy"></div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">NUTTERY — THE LAST ONE</h3>
+              <div class="project-card-footer"><a href="nuttery.html" class="card-view-btn">View Gallery (6) →</a></div>
+            </div>
+          </article>
+          <article class="project-card" data-category="branding">
+            <div class="project-card-header"><span class="card-cat-pill">BAKERY IDENTITY / PACKAGING</span></div>
+            <div class="project-card-thumb"><img src="assets/break/01.webp" alt="BREAK — A Break Worth Taking" loading="lazy"></div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">BREAK — A BREAK WORTH TAKING</h3>
+              <div class="project-card-footer"><a href="break.html" class="card-view-btn">View Gallery (7) →</a></div>
+            </div>
+          </article>
+        </section>
+
         <!-- 7 Horizontal Numbered Bars (Direct Reference Panel 3 Layout) -->
         <div class="project-bars-list" role="navigation" aria-label="Direct project links"><!-- PROJECT_BARS_START --><a href="eish-open-circle.html" class="project-bar-item c-yellow" data-category="branding"><div class="bar-left"><span class="bar-num">01</span><span class="bar-title">EISH — OPEN CIRCLE</span></div><div class="bar-right"><span class="bar-count-badge">16 VISUALS</span><span class="bar-arrow">→</span></div></a>
 <a href="fuzy-fruit-soda.html" class="project-bar-item c-lavender" data-category="branding"><div class="bar-left"><span class="bar-num">02</span><span class="bar-title">FUZY — FRUIT OUT OF LINE</span></div><div class="bar-right"><span class="bar-count-badge">33 VISUALS</span><span class="bar-arrow">→</span></div></a>
@@ -290,25 +323,6 @@
 <article class="project-card" data-category="editorial"><div class="project-card-header"><span class="card-num-pill">PROJECT 08</span><span class="card-cat-pill">TRAINING TOPS / EDITORIAL</span></div><div class="project-card-thumb"><img src="madrid-olive-portrait.webp" alt="NEXT SPORTSWEAR — TRAINING TOPS EDITORIAL" loading="lazy"><span class="card-overlay-badge">4 IMAGES</span></div><div class="project-card-body"><div><h3 class="project-card-title">NEXT SPORTSWEAR — TRAINING TOPS EDITORIAL</h3><p class="project-card-desc">Football training-top editorial imagery featuring Real Madrid and Al Ahly looks, outdoor styling, and realistic product details.</p></div><div class="project-card-footer"><span class="pill-tag mint">editorial</span><a href="training-tops-editorial.html" class="card-view-btn">View Gallery (4) →</a></div></div></article>
 <article class="project-card" data-category="advertising"><div class="project-card-header"><span class="card-num-pill">PROJECT 09</span><span class="card-cat-pill">CAMPAIGNS / ADVERTISING</span></div><div class="project-card-thumb"><img src="barcelona-buy2get1.webp" alt="NEXT SPORTSWEAR — THE OFFER SERIES" loading="lazy"><span class="card-overlay-badge">11 IMAGES</span></div><div class="project-card-body"><div><h3 class="project-card-title">NEXT SPORTSWEAR — THE OFFER SERIES</h3><p class="project-card-desc">An advertising visual series presenting football kits and limited-time offer concepts through striking typography and product-first scenes.</p></div><div class="project-card-footer"><span class="pill-tag yellow">advertising</span><a href="next-campaigns.html" class="card-view-btn">View Gallery (11) →</a></div></div></article>
 <article class="project-card" data-category="advertising"><div class="project-card-header"><span class="card-num-pill">PROJECT 10</span><span class="card-cat-pill">POSTER / PRODUCT IMAGERY</span></div><div class="project-card-thumb"><img src="el-clasico-matchday.webp" alt="MATCHDAY — POSTERS &amp; PRODUCT DETAILS" loading="lazy"><span class="card-overlay-badge">4 IMAGES</span></div><div class="project-card-body"><div><h3 class="project-card-title">MATCHDAY — POSTERS &amp; PRODUCT DETAILS</h3><p class="project-card-desc">A selection of matchday graphics, promotional posters, club-jersey arrangements, and product detail studies.</p></div><div class="project-card-footer"><span class="pill-tag pink">advertising</span><a href="matchday-design.html" class="card-view-btn">View Gallery (4) →</a></div></div></article><!-- PROJECT_CARDS_END -->
-        </div>
-
-        <div class="project-cards-grid" aria-label="Recent projects">
-          <article class="project-card" data-category="branding">
-            <div class="project-card-header"><span class="card-cat-pill">BRAND IDENTITY / CAMPAIGN</span></div>
-            <div class="project-card-thumb"><img src="assets/nuttery/01.webp" alt="NUTTERY — The Last One" loading="lazy"></div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">NUTTERY — THE LAST ONE</h3>
-              <div class="project-card-footer"><a href="nuttery.html" class="card-view-btn">View Gallery (6) →</a></div>
-            </div>
-          </article>
-          <article class="project-card" data-category="branding">
-            <div class="project-card-header"><span class="card-cat-pill">BAKERY IDENTITY / PACKAGING</span></div>
-            <div class="project-card-thumb"><img src="assets/break/01.webp" alt="BREAK — A Break Worth Taking" loading="lazy"></div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">BREAK — A BREAK WORTH TAKING</h3>
-              <div class="project-card-footer"><a href="break.html" class="card-view-btn">View Gallery (7) →</a></div>
-            </div>
-          </article>
         </div>
 
       </div>
