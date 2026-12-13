@@ -1,5 +1,72 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+    "url": "velox.html",
+    "includeWithManagedProjects": true,
+    "color": "yellow",
+    "category": "static ads",
+    "title": "VELOX — TIME HAS TEXTURE",
+    "navTitle": "VELOX",
+    "label": "STATIC ADS",
+    "description": "What would time feel like? Three watches take shape through torn rubber, sculpted metal and stitched leather.",
+    "cover": "assets/velox/01.webp",
+    "images": [
+      {
+        "src": "assets/velox/01.webp",
+        "caption": "Time Has Texture — Collection",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/02.webp",
+        "caption": "Daytona — Built for the Rush",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/03.webp",
+        "caption": "Datejust — Catch the Light",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/04.webp",
+        "caption": "Tank — Cut from Character",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/05.webp",
+        "caption": "Daytona on the wrist",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/06.webp",
+        "caption": "Datejust on the wrist",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/07.webp",
+        "caption": "Tank on the wrist",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/velox/08.webp",
+        "caption": "Which Feels Right? — Pick your watch",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "details": {
+      "brief": "Give each watch a distinct identity in the feed while keeping all five ads recognizably VELOX.",
+      "direction": "Red rubber tears around the Daytona. Blue metal echoes the ridges of the Datejust bezel. Stitched leather curves around the Tank’s gold case.",
+      "role": "Creative concept, art direction and social media design by Essam Adel.",
+      "workflow": "Self-initiated campaign concept for VELOX, 2026. AI-assisted imagery."
+    }
+  },
+  {
     "url": "heatwave-winter.html",
     "includeWithManagedProjects": true,
     "managedProjectId": "project-4484bd6a-3baf-4a7c-86e0-9e91e1a4c4b1",
