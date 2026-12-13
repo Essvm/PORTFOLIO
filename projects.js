@@ -1,6 +1,7 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
     "url": "heatwave-winter.html",
+    "includeWithManagedProjects": true,
     "managedProjectId": "project-4484bd6a-3baf-4a7c-86e0-9e91e1a4c4b1",
     "color": "orange",
     "category": "advertising",
