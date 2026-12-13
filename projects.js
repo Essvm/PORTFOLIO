@@ -68,6 +68,24 @@ globalThis.PORTFOLIO_PROJECTS = [
         "caption": "Story 05 — Pizza Is the Plan",
         "width": 1080,
         "height": 1920
+      },
+      {
+        "src": "assets/pan-house/Static-01-Stole-Dinner.webp",
+        "caption": "Static Ad 01 — The Grinch Stole Dinner",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/pan-house/Static-02-Green-Handed.webp",
+        "caption": "Static Ad 02 — Caught Green-Handed",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/pan-house/Static-03-The-Plan.webp",
+        "caption": "Static Ad 03 — Pizza Is the Plan",
+        "width": 1122,
+        "height": 1402
       }
     ],
     "details": {
