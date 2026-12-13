@@ -1,5 +1,85 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+    "url": "pan-house.html",
+    "color": "pink",
+    "category": "advertising",
+    "title": "PAN HOUSE PIZZA — JUST ONE SLICE",
+    "navTitle": "PAN HOUSE PIZZA",
+    "label": "HOLIDAY CAMPAIGN / SOCIAL MEDIA",
+    "description": "The Grinch promises to take just one slice. Seven boxes later, Pan House has its holiday campaign.",
+    "cover": "assets/pan-house/Carousel-01-One-Slice.webp",
+    "images": [
+      {
+        "src": "assets/pan-house/Carousel-01-One-Slice.webp",
+        "caption": "Carousel 01 — Just One Slice",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "src": "assets/pan-house/Carousel-02-The-Road.webp",
+        "caption": "Carousel 02 — One for the Road",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "src": "assets/pan-house/Carousel-03-At-Home.webp",
+        "caption": "Carousel 03 — One More at Home",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "src": "assets/pan-house/Carousel-04-Seven-Boxes.webp",
+        "caption": "Carousel 04 — Seven Boxes",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "src": "assets/pan-house/Carousel-05-The-Plan.webp",
+        "caption": "Carousel 05 — Pizza Is the Plan",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "src": "assets/pan-house/Stories-01-One-Slice.webp",
+        "caption": "Story 01 — Just One Slice",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "src": "assets/pan-house/Stories-02-The-Road.webp",
+        "caption": "Story 02 — One for the Road",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "src": "assets/pan-house/Stories-03-At-Home.webp",
+        "caption": "Story 03 — One More at Home",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "src": "assets/pan-house/Stories-04-Seven-Boxes.webp",
+        "caption": "Story 04 — Seven Boxes",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "src": "assets/pan-house/Stories-05-The-Plan.webp",
+        "caption": "Story 05 — Pizza Is the Plan",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "details": {
+      "summary": "It starts with a selfie and a single slice. A car ride, a mirror confession and seven boxes later, the Grinch has a new holiday plan.",
+      "brief": "Make Pan House the punchline of a five-frame holiday story that works in both the feed and Stories.",
+      "direction": "Phone flash catches the Grinch mid-bite. Red checks follow him from the market to the car, then frame the final pizza shot.",
+      "role": "Campaign concept, art direction, copywriting and Photoshop layouts.",
+      "workflow": "Independent concept with AI-assisted imagery. No official affiliation with the Grinch rights holders."
+    },
+    "includeWithManagedProjects": true
+  },
+  {
     "url": "nuttery.html",
     "managedProjectId": "project-0a510838-dceb-4316-96ec-38b826eae170",
     "color": "mint",
