@@ -1,6 +1,7 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
     "url": "velox.html",
+    "managedProjectId": "project-4e4add96-e6dc-4d7f-b9b6-548761f3d4fd",
     "includeWithManagedProjects": true,
     "color": "yellow",
     "category": "static ads",
