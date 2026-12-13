@@ -1,6 +1,7 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
     "url": "pan-house.html",
+    "managedProjectId": "project-d3284f21-8962-464e-b595-836d7328c162",
     "color": "pink",
     "category": "advertising",
     "title": "PAN HOUSE PIZZA — JUST ONE SLICE",
