@@ -1,5 +1,78 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+    "url": "heatwave-winter.html",
+    "managedProjectId": "project-4484bd6a-3baf-4a7c-86e0-9e91e1a4c4b1",
+    "color": "orange",
+    "category": "advertising",
+    "title": "HEATWAVE — WINTER / COLD CITY",
+    "navTitle": "HEATWAVE",
+    "label": "WINTER CAMPAIGN / SOCIAL MEDIA",
+    "description": "On a rainy night in Alexandria, a bucket of hot chicken doubles as central heating. Nine winter ads for HEATWAVE.",
+    "cover": "assets/heatwave-winter/05.webp",
+    "images": [
+      {
+        "src": "assets/heatwave-winter/01.webp",
+        "caption": "Central Heating",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/02.webp",
+        "caption": "Weather Exception",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/03.webp",
+        "caption": "Hot Pockets",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/04.webp",
+        "caption": "No Gloves Needed",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/05.webp",
+        "caption": "Cold City. Hot Chicken.",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/06.webp",
+        "caption": "Winter Identity",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/07.webp",
+        "caption": "Defrost Mode",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/08.webp",
+        "caption": "Winter Survival Kit",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/heatwave-winter/09.webp",
+        "caption": "Too Hot to Snow",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "details": {
+      "brief": "Give people in Alexandria a reason to reach for hot chicken on the coldest days of the year.",
+      "direction": "Steam cuts through rain on a car window. A scarf wraps around a chicken bucket. Orange packaging stands out against the blue of the city at night.",
+      "role": "Campaign concept, art direction, copywriting and Photoshop retouching.",
+      "workflow": "Independent concept with AI-assisted imagery and Photoshop retouching."
+    }
+  },
+  {
     "url": "pan-house.html",
     "managedProjectId": "project-d3284f21-8962-464e-b595-836d7328c162",
     "color": "pink",
