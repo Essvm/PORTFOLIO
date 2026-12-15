@@ -365,7 +365,7 @@ function initArcadeSounds() {
 /* Load anonymous analytics on every portfolio page. */
 (function () {
   const script = document.createElement('script');
-  script.src = new URL('analytics.js?v=studio-20261119', document.currentScript.src).href;
+  script.src = new URL('analytics.js?v=managed-2', document.currentScript.src).href;
   script.defer = true;
   document.head.appendChild(script);
 })();

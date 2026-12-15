@@ -39,7 +39,7 @@
         .map(project => [project.managedProjectId, project.url]));
       const managedProjects = body.projects.map(project => {
         const legacyUrl = legacyUrls.get(project.id);
-        if (legacyUrl === 'velox.html' && project.label?.trim().toUpperCase() === 'STATIC ADS') return { ...project, category: 'static ads', url: legacyUrl };
+        if (['velox.html', 'laneige.html'].includes(legacyUrl) && project.label?.trim().toUpperCase() === 'STATIC ADS') return { ...project, category: 'static ads', url: legacyUrl };
         return legacyUrl ? { ...project, url: legacyUrl } : project;
       });
       const managedUrls = new Set(managedProjects.map(project => project.url));

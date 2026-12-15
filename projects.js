@@ -1,5 +1,43 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+    "url": "laneige.html",
+    "includeWithManagedProjects": true,
+    "color": "pink",
+    "category": "static ads",
+    "title": "LANEIGE — MIDNIGHT CRAVINGS",
+    "navTitle": "LANEIGE",
+    "label": "STATIC ADS",
+    "description": "Three midnight treats for a bedtime lip care ritual. Gummy Bear, Lemon Sorbet and Berry each get a dessert-inspired scene.",
+    "cover": "assets/laneige/01.webp",
+    "images": [
+      {
+        "src": "assets/laneige/01.webp",
+        "caption": "Gummy Bear — A little sweetness before sleep.",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/laneige/02.webp",
+        "caption": "Lemon Sorbet — A little zest before rest.",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "src": "assets/laneige/03.webp",
+        "caption": "Berry — A berry sweet goodnight.",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "details": {
+      "brief": "Turn three flavors of the LANEIGE Lip Sleeping Mask into a series of social ads about midnight cravings.",
+      "direction": "Window light and a violet backdrop connect the series. Translucent candy, lemon ice and whipped berries give each flavor its own texture.",
+      "role": "Art direction, Photoshop compositing, lighting and typography by Essam Adel.",
+      "workflow": "Unofficial concept campaign, 2026. Gummy Bear and Berry use AI-generated product scenes. Lemon Sorbet combines a product photograph with an AI-generated set, hand-painted shadows and a masked reflection in Photoshop."
+    },
+    "managedProjectId": "project-696039a1-afb3-4d72-9edc-94beaeb55d2e"
+  },
+  {
     "url": "velox.html",
     "managedProjectId": "project-4e4add96-e6dc-4d7f-b9b6-548761f3d4fd",
     "includeWithManagedProjects": true,

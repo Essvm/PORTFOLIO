@@ -21,8 +21,13 @@
   const excluded = () => get(local, EXCLUDE) === '1' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
   if (excluded()) return;
   if (location.origin !== 'https://essvm.github.io' || !/^\/PORTFOLIO\/(?:[a-z0-9-]+\.html)?$/.test(location.pathname)) return;
-  const projectId = params.get('id');
-  const trackingPath = location.pathname === '/PORTFOLIO/project.html' && /^[a-z0-9][a-z0-9-]{1,79}$/.test(projectId || '') ? location.pathname + '?id=' + projectId : location.pathname;
+  // Dedicated portfolio pages use the same project key as their dashboard gallery.
+  const dedicated = (globalThis.PORTFOLIO_PROJECTS || []).find(p =>
+    '/PORTFOLIO/' + p.url === location.pathname && /^project-[a-f0-9-]{36}$/.test(p.managedProjectId || p.id || ''));
+  const projectId = dedicated ? (dedicated.managedProjectId || dedicated.id) :
+    (location.pathname === '/PORTFOLIO/project.html' ? params.get('id') : null);
+  const trackingPath = /^[a-z0-9][a-z0-9-]{1,79}$/.test(projectId || '') ?
+    '/PORTFOLIO/project.html?id=' + projectId : location.pathname;
   let tab;
   try { tab = crypto.randomUUID(); } catch { return; }
   let visitor;
@@ -77,6 +82,7 @@
   window.addEventListener('pageshow', event => { if (event.persisted) sent = false; syncVisibility(); });
   window.addEventListener('storage', event => { if (event.key === EXCLUDE) syncVisibility(); });
   const projectFromPage = () => {
+    if (dedicated) return projectId;
     const id = new URLSearchParams(location.search).get('id');
     if (location.pathname === '/PORTFOLIO/project.html' && /^[a-z0-9][a-z0-9-]{1,79}$/.test(id || '')) return id;
     const file = location.pathname.split('/').pop();
