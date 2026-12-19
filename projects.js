@@ -1,5 +1,30 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+    "url": "garnier.html",
+    "includeWithManagedProjects": true,
+    "color": "yellow",
+    "category": "static ads",
+    "title": "GARNIER — FRESH START",
+    "navTitle": "Garnier",
+    "label": "STATIC ADS",
+    "description": "A splash of water catches the morning light in this concept ad for Garnier Vitamin C Brightening Cream Cleanser.",
+    "cover": "assets/garnier/01.webp",
+    "images": [
+      {
+        "src": "assets/garnier/01.webp",
+        "caption": "Fresh Start — Garnier Vitamin C cleanser framed by a splash of water and fresh orange slices.",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "details": {
+      "brief": "Capture the feeling of the first splash of water on your face in the morning.",
+      "direction": "The curve of the splash follows the tilted bottle. Sunlight ripples across the golden background, and a dark green headline picks up the color of the leaf.",
+      "role": "Art direction, Photoshop compositing, lighting and typography by Essam Adel.",
+      "workflow": "Personal concept, 2026. Created independently by Essam Adel for portfolio use."
+    }
+  },
+  {
     "url": "laneige.html",
     "includeWithManagedProjects": true,
     "color": "pink",
