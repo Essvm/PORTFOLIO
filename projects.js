@@ -8,82 +8,82 @@ globalThis.PORTFOLIO_PROJECTS = [
   "navTitle": "NOT PERFECT",
   "label": "BRAND IDENTITY / PACKAGING / CAMPAIGN",
   "description": "A conceptual makeup brand built around one belief: beauty doesn't need to be perfect. It treats makeup as a tool for self-expression, not a way to hide.",
-  "cover": "assets/not-perfect/01.webp",
+  "cover": "01.webp",
   "images": [
     {
-      "src": "assets/not-perfect/01.webp",
+      "src": "01.webp",
       "caption": "The Mark: One pink swipe, proudly imperfect.",
       "width": 1536,
       "height": 1024
     },
     {
-      "src": "assets/not-perfect/02.webp",
+      "src": "02.webp",
       "caption": "No Filter Lip Gloss: Shine with nothing to hide.",
       "width": 1598,
       "height": 2000
     },
     {
-      "src": "assets/not-perfect/03.webp",
+      "src": "03.webp",
       "caption": "The Full Collection: Every mood, one rule-free family.",
       "width": 1600,
       "height": 1067
     },
     {
-      "src": "assets/not-perfect/04.webp",
+      "src": "04.webp",
       "caption": "Second Skin Tint: Real skin. Real you.",
       "width": 1598,
       "height": 2000
     },
     {
-      "src": "assets/not-perfect/05.webp",
+      "src": "05.webp",
       "caption": "Own Your Blush: Color without rules.",
       "width": 1598,
       "height": 2000
     },
     {
-      "src": "assets/not-perfect/06.webp",
+      "src": "06.webp",
       "caption": "Unapologetic Lipstick: Bold, and not sorry.",
       "width": 1598,
       "height": 2000
     },
     {
-      "src": "assets/not-perfect/07.webp",
+      "src": "07.webp",
       "caption": "Play Your Way Palette: Nine shades, your rules.",
       "width": 1598,
       "height": 2000
     },
     {
-      "src": "assets/not-perfect/08.webp",
+      "src": "08.webp",
       "caption": "Let It Show Primer: Prep your skin, don't hide it.",
       "width": 1125,
       "height": 2000
     },
     {
-      "src": "assets/not-perfect/09.webp",
+      "src": "09.webp",
       "caption": "Gloss Your Mood: Shine differently.",
       "width": 1122,
       "height": 1402
     },
     {
-      "src": "assets/not-perfect/10.webp",
+      "src": "10.webp",
       "caption": "Show Your Skin: A blush that keeps it real.",
       "width": 1122,
       "height": 1402
     },
     {
-      "src": "assets/not-perfect/11.webp",
+      "src": "11.webp",
       "caption": "Gloss Your Mood: Comfort looks good on you.",
       "width": 1122,
       "height": 1402
     },
     {
-      "src": "assets/not-perfect/12.webp",
+      "src": "12.webp",
       "caption": "Show Your Skin: Texture, color and confidence.",
       "width": 1122,
       "height": 1402
     },
     {
-      "src": "assets/not-perfect/13.webp",
+      "src": "13.webp",
       "caption": "Show Your Skin: Nothing to fix, everything to show.",
       "width": 1122,
       "height": 1402
