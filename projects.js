@@ -1,5 +1,102 @@
 globalThis.PORTFOLIO_PROJECTS = [
   {
+  "url": "not-perfect.html",
+  "includeWithManagedProjects": true,
+  "color": "pink",
+  "category": "branding",
+  "title": "NOT PERFECT — Beauty Without the Rules",
+  "navTitle": "NOT PERFECT",
+  "label": "BRAND IDENTITY / PACKAGING / CAMPAIGN",
+  "description": "A conceptual makeup brand built around one belief: beauty doesn't need to be perfect. It treats makeup as a tool for self-expression, not a way to hide.",
+  "cover": "assets/not-perfect/01.webp",
+  "images": [
+    {
+      "src": "assets/not-perfect/01.webp",
+      "caption": "The Mark: One pink swipe, proudly imperfect.",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "assets/not-perfect/02.webp",
+      "caption": "No Filter Lip Gloss: Shine with nothing to hide.",
+      "width": 1598,
+      "height": 2000
+    },
+    {
+      "src": "assets/not-perfect/03.webp",
+      "caption": "The Full Collection: Every mood, one rule-free family.",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "assets/not-perfect/04.webp",
+      "caption": "Second Skin Tint: Real skin. Real you.",
+      "width": 1598,
+      "height": 2000
+    },
+    {
+      "src": "assets/not-perfect/05.webp",
+      "caption": "Own Your Blush: Color without rules.",
+      "width": 1598,
+      "height": 2000
+    },
+    {
+      "src": "assets/not-perfect/06.webp",
+      "caption": "Unapologetic Lipstick: Bold, and not sorry.",
+      "width": 1598,
+      "height": 2000
+    },
+    {
+      "src": "assets/not-perfect/07.webp",
+      "caption": "Play Your Way Palette: Nine shades, your rules.",
+      "width": 1598,
+      "height": 2000
+    },
+    {
+      "src": "assets/not-perfect/08.webp",
+      "caption": "Let It Show Primer: Prep your skin, don't hide it.",
+      "width": 1125,
+      "height": 2000
+    },
+    {
+      "src": "assets/not-perfect/09.webp",
+      "caption": "Gloss Your Mood: Shine differently.",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "src": "assets/not-perfect/10.webp",
+      "caption": "Show Your Skin: A blush that keeps it real.",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "src": "assets/not-perfect/11.webp",
+      "caption": "Gloss Your Mood: Comfort looks good on you.",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "src": "assets/not-perfect/12.webp",
+      "caption": "Show Your Skin: Texture, color and confidence.",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "src": "assets/not-perfect/13.webp",
+      "caption": "Show Your Skin: Nothing to fix, everything to show.",
+      "width": 1122,
+      "height": 1402
+    }
+  ],
+  "details": {
+    "brief": "Create a distinctive, accessible makeup brand that challenges unrealistic beauty standards and encourages women to embrace their natural features.",
+    "direction": "Raw, textured skin meets bold typography. Warm neutrals, deep charcoal and coral accents balance natural beauty with confident expression.",
+    "role": "Creative strategy, visual identity, logo and typography, color palette, packaging, creative direction and campaign design.",
+    "workflow": "Concept project. Made with Adobe Illustrator, Adobe Photoshop and generative AI tools."
+  }
+},
+  {
     "url": "garnier.html",
     "includeWithManagedProjects": true,
     "color": "yellow",
